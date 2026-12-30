@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<title>沐土器所　陶藝工作室 ｜ 虛構示範</title>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true"><defs>
+ <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8a5.5 5.5 0 0 1 10-3a5.5 5.5 0 0 1 10 3C22 14 15 18 12 21Z"/></symbol>
+ <symbol id="bud" viewBox="0 0 48 48"><path d="M18 5h12v8c0 8 12 6 12 19q0 8-10 10H16Q6 40 6 32C6 19 18 21 18 13ZM18 9h12M13 41h22"/></symbol>
+ <symbol id="cup" viewBox="0 0 48 48"><path d="M7 12q17-3 34 0l-3 20q-2 7-9 7H19q-8 0-9-7ZM7 12q17 4 34 0M15 38v4h18v-4"/></symbol>
+ <symbol id="bowl" viewBox="0 0 48 48"><path d="M3 18Q24 12 45 18Q43 36 24 38Q6 36 3 18ZM3 18Q24 24 45 18M16 37v4h16v-4"/></symbol>
+ <symbol id="set" viewBox="0 0 48 48"><path d="M2 25h21q-1 12-10 12T2 25M7 39h12M29 6h9v10q0 4 6 9v12q0 4-8 4H26q-3 0-3-4V25q6-5 6-9Z"/></symbol>
+</defs></svg>
+<a class="skip" href="#catalog">跳到器物索引</a>
+<header>
+ <a class="mark" href="#top" aria-label="沐土器所回頁首"><svg viewBox="0 0 54 44" aria-hidden="true"><path d="M2 20Q8 38 27 38T52 20Z M13 42h28M12 16Q15 4 27 4T42 16M27 4V0M16 12h22"/></svg>MU TU <em>CERAMICS</em></a>
+ <small>虛構示範　·　AI 協助　·　非客戶委託</small>
+ <nav><a href="#catalog">器物索引</a><a href="#about">工房</a><a href="#tray"><svg aria-hidden="true"><use href="#heart"/></svg>收藏盤 <span id="count">0</span></a></nav>
+</header>
+<main>
+ <section class="stage" aria-label="沐土器所器物展示">
+  <div class="picture">
+   <img src="assets/atelier.webp" alt="陽光照在長頸白陶瓶、青綠色圓瓶與赤陶碗上" width="2400" height="1080">
+   <button class="pin" aria-haspopup="dialog" aria-label="細看白露花器">＋</button>
+   <button class="pin" aria-haspopup="dialog" aria-label="細看青潭花器">＋</button>
+   <button class="pin" aria-haspopup="dialog" aria-label="細看柿紅飯碗">＋</button>
+  </div>
+  <div class="name"><h1>沐土器所</h1><span>陶藝工作室</span><b aria-hidden="true">沐<br>土</b></div>
+  <p class="guide">點選 ⊕ 細看器物</p>
+ </section>
+ <section class="page" id="catalog" tabindex="-1">
+  <div class="topline"><div><span class="en">01　 /　 THE COLLECTION</span><h2>器物索引</h2></div>
+  <div id="filters" role="group" aria-label="選擇器物分類">
+   <button><svg aria-hidden="true"><use href="#set"/></svg>全部</button>
+   <button><svg aria-hidden="true"><use href="#bud"/></svg>花器</button>
+   <button><svg aria-hidden="true"><use href="#bowl"/></svg>飯碗</button>
+   <button><svg aria-hidden="true"><use href="#cup"/></svg>茶杯</button>
+  </div></div>
+  <div class="legend"><span>輕觸器物切換視角與閱讀釉色筆記。</span><span id="result" role="status"></span></div>
+  <div id="objects"></div>
+ </section>
+ <section id="tray" tabindex="-1">
+  <div class="page">
+   <div class="topline"><div><span class="en">02　 /　 YOUR SHELF</span><h2>收藏盤</h2></div><p id="summary" role="status"></p></div>
+   <div id="display"></div>
+   <div class="options"><a href="#catalog">回索引挑選 ↑</a><button id="removeAll">清空收藏盤</button><button id="undo" hidden>復原清空</button></div>
+   <p class="safe">收藏僅供本頁預覽，重新載入即清空。<br>不收送個資、不下單、不付款。</p>
+  </div>
+ </section>
+ <section class="page about" id="about"><div><span class="en">03　 /　 STUDIO NOTES</span><h2>工房手記</h2></div>
+  <div><h3>在光裡，讀一件器物。</h3><p>形狀相近的兩只杯子，轉一個方向就有了不同的表情。沿著器身看刻紋，再從上方看口沿、內壁與落釉，試著替一頓飯選出合意的搭配。</p>
+  <p>沐土器所是虛構的陶藝工作室。六件器物均為原創數位模型，尺寸與釉色是設計構想，沒有實體商品。</p></div>
+ </section>
+</main>
+<footer><span>虛構示範　·　AI 協助　·　非客戶委託</span><a href="#top">回頁首 ↑</a></footer>
+<dialog aria-labelledby="title" aria-describedby="local">
+ <button class="close" aria-label="關閉器物細節" autofocus>×</button>
+ <div class="detail">
+  <div class="photo"><img id="large" src="assets/0-side.webp" alt=""><div class="switch" role="group" aria-label="觀看角度"><button>側面</button><button>俯視</button></div></div>
+  <div class="text"><small id="code"></small><h2 id="title"></h2><p id="dim"></p><h3>釉色筆記</h3><p id="note"></p><button id="keep">放入收藏盤</button><p id="local">虛構器物，僅供本頁預覽。<br>不收送個資、不下單、不付款。</p></div>
+ </div>
+</dialog>
+<p class="sr" role="status" id="speak"></p>
+</body>
+</html>
